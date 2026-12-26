@@ -1,5 +1,5 @@
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
-import heroPhoto from "../assets/Quido_Huba_Graduating.jpg";
+import heroPhoto from "../assets/Quido_Huba_Graduating.webp";
 
 const socialLinks = [
   { label: "GitHub", href: "https://github.com/solkman", icon: FaGithub },
