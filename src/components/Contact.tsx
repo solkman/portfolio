@@ -10,15 +10,16 @@ function Contact() {
                     <span className="text-on-accent/40">talk</span>
                 </h2>
 
+                {/* TODO: replace the placeholder below with one or two sentences about the roles you are looking for */}
                 <p className="max-w-xl text-lg leading-relaxed text-on-accent/85">
                     [One or two sentences: you are open to software engineering roles in Denmark.]
                 </p>
 
                 <a
-                    href="mailto:YOUR_EMAIL"
+                    href="mailto:quido.huba@gmail.com"
                     className="self-start break-all font-display text-2xl font-bold tracking-tight underline decoration-on-accent/40 decoration-2 underline-offset-8 transition hover:decoration-on-accent md:text-4xl"
                 >
-                    YOUR_EMAIL
+                    quido.huba@gmail.com
                 </a>
 
                 <div className="flex flex-wrap gap-3">
@@ -31,7 +32,7 @@ function Contact() {
                         GitHub
                     </a>
                     <a
-                        href="YOUR_LINKEDIN_URL"
+                        href="https://www.linkedin.com/in/quido-huba-79183329a/"
                         target="_blank"
                         rel="noreferrer"
                         className="rounded-lg border-2 border-on-accent/45 px-5 py-3 font-semibold transition hover:border-on-accent"
@@ -39,7 +40,9 @@ function Contact() {
                         LinkedIn
                     </a>
                     <a
-                        href="#"
+                        href={`${import.meta.env.BASE_URL}Quido_Huba_CV.pdf`}
+                        target="_blank"
+                        rel="noreferrer"
                         className="rounded-lg border-2 border-on-accent bg-on-accent px-5 py-3 font-semibold text-accent transition hover:bg-transparent hover:text-on-accent"
                     >
                         My Resume

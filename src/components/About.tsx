@@ -1,6 +1,8 @@
+import aboutPhoto from "../assets/Quido_Huba_posing.jpg";
+
 const stats = [
-    { value: "3+", label: "Years of coding" },
-    { value: "3", label: "Countries lived in" },
+    { value: "8", label: "Years in IT" },
+    { value: "4", label: "Countries lived in" },
     { value: "3", label: "Companies worked at" },
 ];
 
@@ -14,13 +16,13 @@ function About() {
                         Who am <span className="text-ghost">I?</span>
                     </h2>
                     <p className="leading-relaxed text-muted">
-                        Lorem ipsum dolor sit amet...
+                        I grew up in Slovakia and didn't take the straight road into software. Before IT, I worked in warehouses and installed wooden playgrounds, and at Maquita, a Slovak playground company, I ended up looking after their websites and Linux server too. That's where I realised I didn't just want to keep things running, I wanted to build them.
                     </p>
                     <p className="leading-relaxed text-muted">
-                        Lorem ipsum dolor sit amet...
+                        I studied IT at Brno University of Technology, where my bachelor's thesis was a radar altimeter, and in 2024 I moved to Denmark for an MSc in Software Engineering at SDU. My master's thesis was about estimating blood flow during CPR from sensor data. Along the way I worked as a developer at Alfa IT and Folkaet, building systems that real people use every day.
                     </p>
                     <p className="leading-relaxed text-muted">
-                        Lorem ipsum dolor sit amet...
+                        Outside of code, I'm usually learning something: Danish and German, books about history, economics or sci-fi, or a strategy game that takes far too many hours. I also love logic puzzles, ice hockey and F1.
                     </p>
 
                     <dl className="mt-4 grid grid-cols-3 gap-6 border-t border-line pt-8">
@@ -35,7 +37,13 @@ function About() {
 
                 <div className="w-full flex flex-col gap-3">
                     <p className="font-mono text-base text-accent">Wait a minute, who are you?</p>
-                    <div className="w-1/2 flex-1 min-h-80 rounded-2xl bg-ghost"></div>
+                    <div className="relative w-2/3 flex-1 min-h-80 rounded-2xl">
+                        <img
+                            src={aboutPhoto}
+                            alt="Quido Huba"
+                            className="absolute inset-0 h-full w-full rounded-2xl object-cover"
+                        />
+                    </div>
                 </div>
 
             </div>

@@ -2,9 +2,13 @@ import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import heroPhoto from "../assets/Quido_Huba_Graduating.jpg";
 
 const socialLinks = [
-  { label: "GitHub", href: "#", icon: FaGithub },
-  { label: "LinkedIn", href: "#", icon: FaLinkedin },
-  { label: "Email", href: "#", icon: FaEnvelope },
+  { label: "GitHub", href: "https://github.com/solkman", icon: FaGithub },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/quido-huba-79183329a/",
+    icon: FaLinkedin,
+  },
+  { label: "Email", href: "mailto:quido.huba@gmail.com", icon: FaEnvelope },
 ];
 
 function Hero() {
@@ -24,7 +28,7 @@ function Hero() {
             <span className="inline-block text-accent font-black animate-pulse">
               Quido
             </span>
-            ,a full-stack developer from Slovakia.
+            , a full-stack developer from Slovakia.
           </p>
           <p className="text-lg leading-relaxed text-muted max-w-xl">
             Good software starts with a good question. I like to understand the
@@ -34,13 +38,13 @@ function Hero() {
           </p>
           <div className="flex flex-wrap gap-3">
             <a
-              href="#"
+              href="#projects"
               className="px-6 py-3 bg-accent border border-accent rounded-lg text-on-accent font-semibold capitalize hover:bg-accent-hover transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
               see my projects{" "}
             </a>
             <a
-              href="#"
+              href="#contact"
               className="px-6 py-3 bg-surface border border-line rounded-lg text-heading font-semibold capitalize hover:border-accent transition duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
               Say hello

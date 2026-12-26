@@ -18,6 +18,7 @@ function Skills() {
                 <h2 className="font-display text-4xl font-bold tracking-tight text-heading md:text-5xl">
                     Skills and tools
                 </h2>
+                {/* TODO: replace the placeholder below with one sentence on your strongest skills and what you are learning */}
                 <p className="max-w-xl leading-relaxed text-muted">
                     [One sentence: what you are strongest at and what you are learning right now.]
                 </p>

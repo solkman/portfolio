@@ -15,6 +15,7 @@ function Nav() {
         <span className="text-accent">Q</span>uido{" "}
         <span className="text-accent">H</span>uba
       </a>
+      {/* TODO: add a mobile menu, these links are hidden below the md breakpoint */}
       <ul className=" hidden md:flex gap-8 ">
         {navItems.map((navItem) => (
           <li key={navItem.label}>
