@@ -1,9 +1,9 @@
 import aboutPhoto from "../assets/Quido_Huba_posing.webp";
 
 const stats = [
-  { value: "8", label: "Years in IT" },
+  { value: "3", label: "Years in IT" },
   { value: "4", label: "Countries lived in" },
-  { value: "3", label: "Companies worked at" },
+  { value: "3", label: "Companies worked at IT" },
 ];
 
 function About() {

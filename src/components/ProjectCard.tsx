@@ -1,4 +1,5 @@
 export type Project = {
+    id: string;
     title: string;
     description: string;
     role: string;
@@ -10,11 +11,11 @@ export type Project = {
 
 type ProjectCardProps = Project & { index: number };
 
-function ProjectCard({ title, description, role, impact, tags, image, imageAlt, index }: ProjectCardProps) {
+function ProjectCard({ id, title, description, role, impact, tags, image, imageAlt, index }: ProjectCardProps) {
     const number = String(index + 1).padStart(2, "0");
 
     return (
-        <article className="flex flex-col gap-10 border-t border-line py-16 first:border-t-0 first:pt-0 md:flex-row md:items-center md:gap-16 md:even:flex-row-reverse">
+        <article id={id} className="flex flex-col gap-10 border-t border-line py-16 first:border-t-0 first:pt-0 md:flex-row md:items-center md:gap-16 md:even:flex-row-reverse">
             <div className="aspect-[4/3] w-full overflow-hidden rounded-2xl border border-line bg-chip md:flex-1">
                 {image && <img src={image} alt={imageAlt ?? title} className="size-full object-cover" />}
             </div>

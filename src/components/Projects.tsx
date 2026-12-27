@@ -5,6 +5,7 @@ import vtipnejsivyhravaImage from "../assets/vtipnejsivyhrava.webp";
 
 const projects: Project[] = [
   {
+    id: "project-vtipnejsivyhrava",
     title: "vtipnejsivyhrava.sk",
     description:
       "A Slovak joke site with a cookie-based rating system, built to learn Laravel.",
@@ -13,6 +14,7 @@ const projects: Project[] = [
     image: vtipnejsivyhravaImage,
   },
   {
+    id: "project-folkaet",
     title: "Folkaet",
     description:
       "A matchmaking web app. I develop features in React and TypeScript, from design through code review to release.",
@@ -23,6 +25,7 @@ const projects: Project[] = [
     image: folkaetImage,
   },
   {
+    id: "project-alfa-it",
     title: "Alfa IT",
     description:
       "An internal information system in C# and .NET Core, used daily by both employees and customers.",
