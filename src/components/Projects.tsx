@@ -42,9 +42,7 @@ function Projects() {
   return (
     <section id="projects" className="max-w-7xl mx-auto px-10 py-24">
       <div className="mb-16 flex flex-col gap-3">
-        <span className="font-mono text-xs uppercase tracking-[0.2em] text-accent">
-          What I've built
-        </span>
+        <span className="font-mono text-base text-accent">What I've built</span>
         <h2 className="font-display text-4xl font-bold tracking-tight text-heading md:text-5xl">
           Selected projects I've worked on
         </h2>
