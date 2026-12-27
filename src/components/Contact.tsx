@@ -10,9 +10,9 @@ function Contact() {
                     <span className="text-on-accent/40">talk</span>
                 </h2>
 
-                {/* TODO: replace the placeholder below with one or two sentences about the roles you are looking for */}
                 <p className="max-w-xl text-lg leading-relaxed text-on-accent/85">
-                    [One or two sentences: you are open to software engineering roles in Denmark.]
+                    I'm looking for a software engineering role in Denmark. If you have a team that could use a
+                    curious developer, I'd love to hear from you.
                 </p>
 
                 <a

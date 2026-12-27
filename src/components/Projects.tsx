@@ -6,12 +6,13 @@ import vtipnejsivyhravaImage from "../assets/vtipnejsivyhrava.webp";
 const projects: Project[] = [
   {
     id: "project-vtipnejsivyhrava",
-    title: "vtipnejsivyhrava.sk",
+    title: "vtipnejsi-vyhrava.sk",
     description:
       "A Slovak joke site with a cookie-based rating system, built to learn Laravel.",
     role: "Personal project",
     tags: ["Laravel", "PHP", "Tailwind CSS"],
     image: vtipnejsivyhravaImage,
+    link: { label: "Visit the site", href: "https://vtipnejsi-vyhrava.sk" },
   },
   {
     id: "project-folkaet",

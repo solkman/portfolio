@@ -2,7 +2,10 @@ import { type PathPoint } from "./Path";
 
 export default function PathCard(activePoint: PathPoint) {
   return (
-    <>
+    <div
+      aria-live="polite"
+      className="flex min-h-72 flex-col items-start gap-3 rounded-2xl border border-line bg-surface p-8 md:min-h-56"
+    >
       {activePoint.period && (
         <span className="font-mono text-sm text-accent">
           {activePoint.period}
@@ -22,6 +25,6 @@ export default function PathCard(activePoint: PathPoint) {
           {activePoint.link.label}
         </a>
       )}
-    </>
+    </div>
   );
 }

@@ -7,11 +7,12 @@ export type Project = {
     tags: string[];
     image?: string;
     imageAlt?: string;
+    link?: { label: string; href: string };
 };
 
 type ProjectCardProps = Project & { index: number };
 
-function ProjectCard({ id, title, description, role, impact, tags, image, imageAlt, index }: ProjectCardProps) {
+function ProjectCard({ id, title, description, role, impact, tags, image, imageAlt, link, index }: ProjectCardProps) {
     const number = String(index + 1).padStart(2, "0");
 
     return (
@@ -43,6 +44,17 @@ function ProjectCard({ id, title, description, role, impact, tags, image, imageA
                         </li>
                     ))}
                 </ul>
+
+                {link && (
+                    <a
+                        href={link.href}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="self-start font-semibold text-accent underline decoration-2 underline-offset-4 transition hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    >
+                        {link.label}
+                    </a>
+                )}
             </div>
         </article>
     );

@@ -14,9 +14,10 @@ const points: PathPoint[] = [
   {
     year: "2020",
     label: "Maquita",
+    period: "2018 to 2024",
     title: "Where it started",
     description:
-      "I looked after the websites and Linux server for Maquita, a Slovak playground company, and started my BSc in Information Technology in Brno.",
+      "I was already looking after the websites and Linux server for Maquita, a Slovak playground company, when I started my BSc in Information Technology in Brno in 2020.",
   },
   {
     year: "2023",
@@ -76,11 +77,9 @@ function Path() {
             The route so far
           </h2>
         </div>
-        <div className="flex max-w-md flex-col gap-3 leading-relaxed text-muted">
-          <p>
-            From a playground company's websites to a master's in Denmark.
-          </p>
-        </div>
+        <p className="max-w-md leading-relaxed text-muted">
+          From a playground company's websites to a master's in Denmark.
+        </p>
       </div>
 
       <Timeline
@@ -89,12 +88,7 @@ function Path() {
         onSelect={setActiveIndex}
       />
 
-      <div
-        aria-live="polite"
-        className="flex min-h-72 flex-col items-start gap-3 rounded-2xl border border-line bg-surface p-8 md:min-h-56"
-      >
-        <PathCard {...activePoint} />
-      </div>
+      <PathCard {...activePoint} />
     </section>
   );
 }
